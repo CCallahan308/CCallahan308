@@ -6,7 +6,7 @@ I build the executive view: the few numbers leadership acts on, one agreed defin
 
 **The discipline underneath:** one definition per metric, real baselines, calibration, stated limitations, and every number reproducible from a clean clone. A dashboard no one opens is a cost.
 
-**Now —** Founder & Principal at [CGC Labs](https://cgclabs.org). Direct engagements, and available to consulting firms as a subcontractor on BI and dashboard workstreams (white-label, NDA/MSA/IC in place, HIPAA and PHI insured).
+**Now —** Founder & Principal at [CGC Labs](https://cgclabs.org): one operator, three lines of work. Healthcare analytics (executive dashboards), storefront website design for independent retailers, and data engineering that turns legacy records into ML-ready training data. Direct engagements, and still available to consulting firms as a subcontractor on BI and dashboard workstreams (white-label, NDA/MSA/IC in place, HIPAA and PHI insured).
 
 ---
 
@@ -42,7 +42,7 @@ I build the executive view: the few numbers leadership acts on, one agreed defin
 
 ### Background
 
-- **Founder & Principal, CGC Labs** (2026–present) — executive dashboards and the analysis behind them: one view per audience, one agreed definition per number (KPI governance via MeasureMap), audit-ready CMS, HCAHPS, and MBQIP reporting. Direct retainers, and subcontract BI delivery for consulting firms.
+- **Founder & Principal, CGC Labs** (2026–present) — three lines of work: healthcare analytics (executive dashboards, one agreed definition per number via MeasureMap, audit-ready CMS, HCAHPS, and MBQIP reporting), storefront website design for independent retailers, and data engineering that structures legacy records for ML/AI training. Direct retainers, and subcontract BI delivery for consulting firms.
 - **BI Analyst** (4 years) — owned the BI function at a critical access hospital on Paragon: executive and board dashboards in Tableau, clinical and operational analytics (physician productivity, SDOH, sepsis, readmissions), 340B compliance, 200+ automated reports and submissions with zero missed deadlines, and the BI-side data transformation on a Veradigm-to-Paragon EMR migration alongside Altera.
 - **MBA + M.S. Data Science**, Eastern University (expected 2027).
 - **Previously —** manufacturing and law enforcement: learned to find signal in noisy data and explain it to people who need a decision, not a model card.
