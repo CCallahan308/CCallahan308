@@ -4,7 +4,7 @@
 
 Ingestion from source systems and public files, dimensional models in DuckDB and dbt, SQL transformations under test, and reconciliation that proves the marts and the pipeline return the same numbers.
 
-Four years as the data person inside a rural critical access hospital running Paragon. I did the BI-side data transformation on a Veradigm to Paragon EMR migration alongside Altera, ran 200+ automated reports and regulatory submissions without missing a deadline, and owned the 340B compliance data. The reporting built on top of that moved patient satisfaction 22 points, got the facility its first 75th-percentile HCAHPS ranking, and replaced a $150,000 vendor dashboard implementation.
+Three years as the data person inside a rural critical access hospital running Paragon. I did the BI-side data transformation on a Veradigm to Paragon EMR migration alongside Altera, ran 200+ automated reports and regulatory submissions without missing a deadline, and owned the 340B compliance data. The reporting built on top of that moved patient satisfaction 22 points, got the facility its first 75th-percentile HCAHPS ranking, and replaced a $150,000 vendor dashboard implementation.
 
 How I work: one written definition per metric, tests on hand-calculated values, chronological splits, limitations stated in the README instead of buried, and every number reproducible from a clean clone. If someone else can't rerun the pipeline, it isn't finished.
 
@@ -47,8 +47,8 @@ Right now I run [CGC Labs](https://cgclabs.org), where the work splits three way
 ### Background
 
 - **Founder and principal, CGC Labs** (2026 to present). Data engineering, structuring legacy records for ML and AI training and building the marts behind the reporting. Healthcare analytics, including audit-ready CMS, HCAHPS, and MBQIP reporting with one agreed definition per number through MeasureMap. Storefront website design for independent retailers. Direct retainers plus subcontract delivery for consulting firms.
-- **BI Analyst**, four years. Owned the data function at a critical access hospital on Paragon: the BI-side data transformation on a Veradigm to Paragon EMR migration alongside Altera, 200+ automated reports and submissions with no missed deadlines, 340B compliance, and the executive, board, and clinical reporting on top of it in Tableau (physician productivity, SDOH, sepsis, readmissions).
-- **MBA and M.S. Data Science**, Eastern University, expected 2027.
+- **BI Analyst**, three years. Owned the data function at a critical access hospital on Paragon: the BI-side data transformation on a Veradigm to Paragon EMR migration alongside Altera, 200+ automated reports and submissions with no missed deadlines, 340B compliance, and the executive, board, and clinical reporting on top of it in Tableau (physician productivity, SDOH, sepsis, readmissions).
+- **MBA and M.S. Data Science**, Eastern University, expected late 2027.
 - Before that, manufacturing and law enforcement. Both taught me to find the signal in messy data and explain it to someone who needs a decision, not a model card.
 
 ---
