@@ -53,4 +53,4 @@ Right now I run [CGC Labs](https://cgclabs.org), where the work splits three way
 
 ---
 
-[Portfolio](https://christiangcallahan.tech) · [CGC Labs](https://cgclabs.org) · [LinkedIn](https://www.linkedin.com/in/christiangcallahan/) · [Email](mailto:Christian.G.Callahan@gmail.com)
+[Portfolio](https://christiangcallahan.tech) · [CGC Labs](https://cgclabs.org) · [Email](mailto:Christian.G.Callahan@gmail.com)
