@@ -53,7 +53,7 @@ A product in progress for documenting metric definitions, named owners, written 
 
 - **Founder and Principal, CGC Labs** (May 2026 to present). Independent practice focused on data engineering, documented pipelines, and handoff.
 - **Business Intelligence Analyst, critical access hospital** (February 2023 to May 2026). I built daily T-SQL ELT and dimensional models. For an acquired clinic's migration into Paragon, I created SQL staging and transformation. I added billing-data validation checks and automated recurring reports and regulatory submissions.
-- **MBA and M.S. Data Science studies, Eastern University** (in progress, expected 2027).
+- **MBA, Eastern University** (in progress, expected 2027).
 - **Bachelor of Applied Science, Business Administration, Peru State College** (2022).
 - Earlier work in manufacturing and law enforcement taught me to find the useful signal in messy information and explain it to people making decisions.
 
