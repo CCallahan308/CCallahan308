@@ -1,53 +1,40 @@
 # Christian G. Callahan
 
-**Data engineer building SQL and Python pipelines, data models, and reporting systems.**
+**Data engineer and BI analyst · Founder of [CGC Labs](https://cgclabs.org/)**
 
-United States | Remote · Open to data engineering roles and project work.
+I build data pipelines that your team can run and check. When a report changes, I want the person responsible for it to be able to trace the number back to the source.
 
-I make the logic explicit, reconcile results to the source, and document the handoff. In healthcare BI, I built daily T-SQL ELT and billing-data validation checks. My independent Python projects use public or synthetic data.
+In my hospital BI role, I built daily SQL loads, checked billing data and helped move clinic records into Paragon. Today I take on contract data engineering work through CGC Labs. You keep the code, the checks and the instructions for running it.
 
-[Review my projects](#selected-work) · [Discuss a role or project](mailto:christian.g.callahan@gmail.com) · [View my portfolio](https://www.christiangcallahan.tech/)
+**[See the pipeline code](https://github.com/CCallahan308/ny-sparcs-healthcare-bi/blob/main/src/ingest.py)** · [Discuss a project with CGC Labs](https://cgclabs.org/hire-a-data-engineer) · [See MeasureMap](https://measuremap.cgclabs.org/)
 
 ## Selected work
 
-These are independent portfolio and academic projects using public or synthetic data.
+These are independent projects using public data. The hospital work above was part of my employment.
 
-### [Multi-Hop GraphRAG](https://github.com/CCallahan308/multihop-graphrag)
+### [New York hospital discharges](https://github.com/CCallahan308/ny-sparcs-healthcare-bi)
 
-I combined graph traversal and vector search with Python, Kuzu, and LanceDB to connect evidence across documents. Compare retrieval paths and inspect the passages behind each answer in the Streamlit demo.
+How do you compare hospital activity across 16 years when the state changes the files? I mapped the fields in New York’s 2009–2024 SPARCS releases to a common structure in Python. A dbt test checks the reporting totals against the discharge records. The hosted demo uses samples from three years.
 
-The demo uses 11 synthetic documents, hash embeddings, and heuristic answer extraction. Its three-question benchmark illustrates the approach; it does not establish general accuracy or production performance.
+[Compare the yearly schemas](https://github.com/CCallahan308/ny-sparcs-healthcare-bi/blob/main/docs/schema_drift.md) · [Inspect the SQL reconciliation test](https://github.com/CCallahan308/ny-sparcs-healthcare-bi/blob/main/sparcs_dbt/tests/assert_marts_reconcile_to_discharges.sql) · [Read the metric definitions](https://github.com/CCallahan308/ny-sparcs-healthcare-bi/blob/main/docs/metric_definitions.md)
 
-[Try the demo](https://ccallahan308-multihop-graphrag.streamlit.app/) · [Read the approach](https://github.com/CCallahan308/multihop-graphrag/blob/main/README.md)
+### [Emergency department wait times in Scotland](https://github.com/CCallahan308/ed-operations-scotland)
 
-### [Permission-aware RAG](https://github.com/CCallahan308/permission-aware-rag)
+Would a forecasting model beat using last month’s four-hour compliance rate? Across 30 sites, the model missed by 2.72 percentage points on average, compared with 2.87 for last month’s rate. The uncertainty interval included zero improvement, so I’d keep the simpler forecast as the benchmark.
 
-Change the tenant, role, and clearance settings to see which synthetic hospital records become eligible for retrieval. I built the demo in Python, filtering records before ranking the eligible passages with lexical cosine similarity.
+## MeasureMap
 
-The Streamlit demo simulates access rules without authentication or database row-level security. The repository includes a separate FastAPI backend with PostgreSQL row-level security, pgvector, and tenant audit chains; that backend does not run in the demo.
+Quality excludes planned readmissions. Finance counts only patients who return to the same hospital. Both reports say “30-day readmission rate.” Which definition did the board approve?
 
-[Try the demo](https://ccallahan308-permission-aware-rag.streamlit.app/) · [Read the approach](https://github.com/CCallahan308/permission-aware-rag/blob/main/README.md)
+I built [MeasureMap](https://measuremap.cgclabs.org/) so hospital and health plan teams can look up the definition, see who owns it and check which version applied on the report date. It runs on your servers. Your reporting system still calculates the rate.
 
-## Other builds
+[See the example and book a 20-minute demo](https://measuremap.cgclabs.org/) · [Compare license costs](https://measuremap.cgclabs.org/pricing)
 
-- **[NY SPARCS Healthcare Operations BI](https://github.com/CCallahan308/ny-sparcs-healthcare-bi):** Python and DuckDB normalize annual discharge files across schema changes and build Parquet reporting marts. The app explores sample data, not statewide totals.
-- **[ED Operations Analytics](https://github.com/CCallahan308/ed-operations-scotland):** Scotland's emergency-department data modeled by site and month in SQL and Python, with reconciliation checks. The forecast comparison's uncertainty interval includes zero improvement.
-- **[Ecommerce Retention & Growth](https://github.com/CCallahan308/ecommerce-retention-growth):** Subscription features using data available before each prediction cutoff, with a real-data sample and a separate synthetic demo.
-- **[AutoModeler](https://github.com/CCallahan308/automodeler):** Financial data to Excel models with linked formulas. Stops when a balance-sheet adjustment exceeds the configured limit.
-- **[Ticket Intel](https://github.com/CCallahan308/ticket-intel):** Classifies support tickets with TF-IDF and Naive Bayes. The app uses synthetic examples; code and evaluation are in the repository.
-- **[SignalForge](https://github.com/CCallahan308/signalforge):** Churn-model comparison on IBM Telco data, with calibration and evaluation choices documented. [Portfolio case study](https://www.christiangcallahan.tech/projects/signalforge).
+## More projects
 
-Additional work: [Rural Hospital Closure Risk](https://github.com/CCallahan308/rural-hospital-distress) · [Pit Wall Intelligence](https://github.com/CCallahan308/pit-wall-intelligence) · [A/B Test & Experimentation Analyzer](https://github.com/CCallahan308/ab-test-analyzer)
-
-## Current work
-
-### [CGC Labs](https://cgclabs.org/)
-
-My independent data engineering practice for organizations big and small, across industries. I extract data from legacy systems and files, build quality checks and documented pipelines, and hand off code and runbooks.
-
-### [MeasureMap](https://measuremap.cgclabs.org/)
-
-A product in progress for documenting metric definitions, named owners, written formulas, source references, and reporting links. Source references are metadata. MeasureMap does not run pipelines or calculations.
+- [Permission-aware retrieval](https://github.com/CCallahan308/permission-aware-rag) filters synthetic records before ranking them. The demo simulates access rules.
+- [Multi-Hop GraphRAG](https://github.com/CCallahan308/multihop-graphrag) traces answers through 11 synthetic documents using graph and vector search.
+- [Ecommerce retention](https://github.com/CCallahan308/ecommerce-retention-growth) uses only information available before each prediction cutoff.
 
 ## Professional background
 
@@ -57,18 +44,8 @@ A product in progress for documenting metric definitions, named owners, written 
 - **Bachelor of Applied Science, Business Administration, Peru State College** (2022).
 - Earlier work in manufacturing and law enforcement taught me to find the useful signal in messy information and explain it to people making decisions.
 
-## Tools by context
+## Work with me
 
-- **Professional work:** T-SQL, PL/SQL, dimensional modeling, ETL and ELT, Tableau, Power Automate, Excel, and Paragon EHR data integration.
-- **Independent projects:** Python, DuckDB, dbt, pandas, Parquet, Kuzu, LanceDB, pytest, GitHub Actions, FastAPI, Streamlit, TypeScript, Next.js, scikit-learn, XGBoost, LightGBM, and Optuna.
-- **Graduate coursework:** Snowflake, BigQuery, Power BI, and R. I do not present these as production experience.
+For a project, tell me where the data lives, what you need to produce and when it’s due. [Talk to me at CGC Labs](https://cgclabs.org/hire-a-data-engineer).
 
-## Discuss a role or project
-
-If you're hiring, email me the role and what your team needs to build. For project work, share your data sources, desired output, and timeline.
-
-[Email Christian](mailto:christian.g.callahan@gmail.com) · [View my portfolio](https://www.christiangcallahan.tech/)
-
----
-
-[Portfolio](https://www.christiangcallahan.tech/) · [CGC Labs](https://cgclabs.org/) · [MeasureMap](https://measuremap.cgclabs.org/) · [LinkedIn](https://www.linkedin.com/in/christiangcallahan/) · [Email](mailto:christian.g.callahan@gmail.com)
+I’m also open to remote data engineering roles in the United States. [Email me about a role](mailto:christian.g.callahan@gmail.com) · [Portfolio](https://www.christiangcallahan.tech/) · [LinkedIn](https://www.linkedin.com/in/christiangcallahan/)
